@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Void Touch - E-commerce</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #0F0E0E;
+      color: #fff;
+    }
+
+    /* Navbar */
+    header {
+      background: #52357B;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #d6b3ff;
+    }
+
+    /* Hero */
+    .hero {
+      height: 80vh;
+      background: linear-gradient(to bottom, rgba(15, 14, 14, 0.6), #0F0E0E), url('https://picsum.photos/1600/900?random=1') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+
+    .hero p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      color: #d6b3ff;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Categories Section */
+    .categories {
+      padding: 4rem 2rem;
+    }
+
+    .category {
+      margin-bottom: 4rem;
+    }
+
+    .category h3 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      color: #d6b3ff;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+
+    .product-card {
+      background: #1a1a1a;
+      border-radius: 20px; /* curved corners */
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+      transform: scale(0.9);
+      opacity: 0;
+      transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+
+    .product-card.show {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    .product-card img {
+      width: 100%;
+      display: block;
+    }
+
+    .product-info {
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .product-info h4 {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+
+    .product-info p {
+      color: #d6b3ff;
+      font-weight: bold;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 25px rgba(82, 53, 123, 0.8);
+    }
+
+    /* Footer */
+    footer {
+      background: #52357B;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #d6b3ff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <h1>Void Touch</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Categories</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <h2>Step Into the Void</h2>
+      <p>Unique Streetwear That Defines You</p>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories">
+    <!-- Shirts -->
+    <div class="category">
+      <h3>Shirts</h3>
+      <div class="products">
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=2"><div class="product-info"><h4>Void Shirt 1</h4><p>$29</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=3"><div class="product-info"><h4>Void Shirt 2</h4><p>$35</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=4"><div class="product-info"><h4>Void Shirt 3</h4><p>$27</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=5"><div class="product-info"><h4>Void Shirt 4</h4><p>$32</p></div></div>
+      </div>
+    </div>
+
+    <!-- Shorts -->
+    <div class="category">
+      <h3>Shorts</h3>
+      <div class="products">
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=6"><div class="product-info"><h4>Void Shorts 1</h4><p>$22</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=7"><div class="product-info"><h4>Void Shorts 2</h4><p>$25</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=8"><div class="product-info"><h4>Void Shorts 3</h4><p>$20</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=9"><div class="product-info"><h4>Void Shorts 4</h4><p>$28</p></div></div>
+      </div>
+    </div>
+
+    <!-- Jackets -->
+    <div class="category">
+      <h3>Jackets</h3>
+      <div class="products">
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=10"><div class="product-info"><h4>Void Jacket 1</h4><p>$59</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=11"><div class="product-info"><h4>Void Jacket 2</h4><p>$65</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=12"><div class="product-info"><h4>Void Jacket 3</h4><p>$72</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=13"><div class="product-info"><h4>Void Jacket 4</h4><p>$80</p></div></div>
+      </div>
+    </div>
+
+    <!-- Sweatpants -->
+    <div class="category">
+      <h3>Sweatpants</h3>
+      <div class="products">
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=14"><div class="product-info"><h4>Void Pants 1</h4><p>$40</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=15"><div class="product-info"><h4>Void Pants 2</h4><p>$44</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=16"><div class="product-info"><h4>Void Pants 3</h4><p>$38</p></div></div>
+        <div class="product-card"><img src="https://picsum.photos/300/300?random=17"><div class="product-info"><h4>Void Pants 4</h4><p>$50</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Void Touch. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Scroll Animation
+    const cards = document.querySelectorAll('.product-card');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    cards.forEach(card => observer.observe(card));
+  </script>
+</body>
+</html>
